@@ -17,8 +17,8 @@ void smaler(int arr[],int n)
 }
 int main()
 {
-    int arr[50] = {5,10,23,45,56}; /*in this case smal is '0' because 0 is present after last*/
-    smaler(arr,50);
+    int arr[5] = {56,10,23,45,5}; /*in this case smal is '0' because 0 is present after last*/
+    smaler(arr,5 );
 
     return 0;
 }
