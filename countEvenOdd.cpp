@@ -1,7 +1,10 @@
 #include <iostream>
+#include<fstream>
 using namespace std;
+
 void countEven(int arr[],int n)
 {
+
     int count = 0;
     for (int i = 0; i < n; i++)
     {
@@ -28,10 +31,15 @@ int countOdd(int arr[],int s)
 }
 int main()
 {
+    ofstream fout;
+    fout.open("n.txt", ios::app);
+
     int arr[10] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
     countEven(arr, 10);
     cout << endl;
     cout<<"total Odd :" << countOdd(arr, 10);
+    fout << countOdd(arr, 10);
+    fout.close();
 
     return 0;
 }
