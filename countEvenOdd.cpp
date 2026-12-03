@@ -2,7 +2,7 @@
 #include<fstream>
 using namespace std;
 
-void countEven(int arr[],int n)
+int countEven(int arr[],int n)
 {
 
     int count = 0;
@@ -15,6 +15,7 @@ void countEven(int arr[],int n)
 
     }
     cout << "total Even :" << count;
+    return count;
 }
 int countOdd(int arr[],int s)
 {
@@ -37,8 +38,9 @@ int main()
     int arr[10] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
     countEven(arr, 10);
     cout << endl;
-    cout<<"total Odd :" << countOdd(arr, 10);
-    fout << countOdd(arr, 10);
+    cout<<"total Odd :" << countOdd(arr, 10)<<endl;;
+    fout << countOdd(arr, 10)<<"\n";
+    fout<<countEven(arr, 10)<<"\n";
     fout.close();
 
     return 0;
